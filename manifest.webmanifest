@@ -1,12 +1,16 @@
 {
-  "name": "MYPROGRESS",
+  "id": "./",
+  "name": "MYPROGRESS – Personal Tracker",
   "short_name": "MYPROGRESS",
+  "description": "Dein privater Fitness-, Pflege- und Style-Tracker.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#101114",
   "theme_color": "#101114",
   "icons": [
-    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"},
+    {"src":"apple-touch-icon.png","sizes":"180x180","type":"image/png","purpose":"any"}
   ]
 }
